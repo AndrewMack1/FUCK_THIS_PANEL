@@ -1,0 +1,21 @@
+﻿debug: true
+uuid: 4ec3bab0-dc49-409a-8228-312dd26a2c1d
+token_id: yGA8yGoba7QWyenO
+token: 2p9ehEsJlHUSDFEjTOxwcPAJtw01URW8td9eCySCtFKdHn6551nsVdLBbIT3uV1i
+api:
+  host: 0.0.0.0
+  port: 8080
+  ssl:
+    enabled: false
+  upload_limit: 100
+system:
+  data: /var/lib/pterodactyl/volumes
+  sftp:
+    bind_port: 2022
+allowed_mounts: []
+remote: "http://panel"
+docker:
+  network:
+    name: pterodactyl_nw
+allowed_origins:
+  - "*"
